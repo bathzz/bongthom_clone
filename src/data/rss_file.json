@@ -1,0 +1,46 @@
+[
+  { 
+    "text": "All current jobs", 
+    "img": "/src/assets/images/feed-icon.gif" 
+ },
+  { 
+    "text": "All current classifieds", 
+    "img": "/src/assets/images/feed-icon.gif" 
+  },
+  { 
+    "text": "BUSINESS - Lease or Sale", 
+    "img": "/src/assets/images/feed-icon.gif" 
+  },
+  { 
+    "text": "COMPUTERS / IT - For Sale", 
+    "img": "/src/assets/images/feed-icon.gif" 
+  },
+  { 
+    "text": "HOUSES/FLATS - For Sale", 
+    "img": "/src/assets/images/feed-icon.gif" 
+  },
+  { 
+    "text": "HOUSES/FLATS - For Rent", 
+    "img": "/src/assets/images/feed-icon.gif" 
+  },
+  { 
+    "text": "LAND - For Sale", 
+    "img": "/src/assets/images/feed-icon.gif" 
+  },
+  { 
+    "text": "SHOPS & SERVICES", 
+    "img": "/src/assets/images/feed-icon.gif" 
+  },
+  { 
+    "text": "THINGS TO DO", 
+    "img": "/src/assets/images/feed-icon.gif" 
+  },
+  { 
+    "text": "VEHICLES - For Sale", 
+    "img": "/src/assets/images/feed-icon.gif" 
+  },
+  {
+    "text": "Click here",
+    "subText": "to download an RSS browser"
+  }
+]

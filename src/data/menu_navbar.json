@@ -1,0 +1,26 @@
+[
+  {
+    "img": "/src/assets/images/Jobs_1_QV.gif",
+    "alt": "logo job1",
+    "title": "Job",
+    "text": "list"
+  },
+  {
+    "img": "/src/assets/images/Jobs_1_search.gif",
+    "alt": "logo job search",
+    "title": "Job",
+    "text": "Search"
+  },
+  {
+    "img": "/src/assets/images/Class_1_QV.gif",
+    "alt": "logo job Classified",
+    "title": "Classified",
+    "text": "list"
+  },
+  {
+    "img": "/src/assets/images/Class_1_Search.gif",
+    "alt": "logo job Classified",
+    "title": "Classified",
+    "text": "Search"
+  }
+]

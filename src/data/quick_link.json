@@ -1,0 +1,24 @@
+[
+  {
+    "text": "Contact us" 
+  },
+  { 
+    "text": "Post Your CV" 
+  },
+  { 
+    "text": "Add New Job"
+  },
+  { 
+    "text": "Add New Classified"
+  },
+  { 
+    "text": "Add New Event" 
+  },
+  { 
+    "text": "List of Companies", "new": "New" 
+  },
+  { 
+    "text": "Live Music & DJ Gig Guide",
+    "icon": "/src/assets/images/LPIcon.png" 
+  }
+]

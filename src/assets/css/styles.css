@@ -1,0 +1,245 @@
+
+* {
+  margin: 0;
+  font-family: sans-serif;
+}
+a:hover{
+  background-color: pink;
+}
+
+.page-wrapper {
+  width: 60%;
+  margin: auto;
+}
+/* header */
+.header {
+  display: flex;
+  padding: 10px;
+  justify-content: center;
+}
+.header-logo {
+  height: 100px;
+  margin-right: 15px;
+}
+.header-name {
+  font-size: 48px;
+  font-weight: 900;
+  color: #00665c;
+  line-height: 1;
+}
+.header-title {
+  font-size: 18px;
+  font-family: serif;
+  font-style: italic;
+}
+ .khmer-banner{
+   background-color: rgb(225, 232, 255);
+   width: 100%;
+   height: 20px;
+   margin-bottom: 20px;
+ }
+
+/* navbar login */
+.navbar {
+  width: 100%;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.navbar-login {
+  width: 20%;
+  background-color: #d5dff2;
+  vertical-align: middle;
+}
+.sidebar {
+  width: 20%;
+  vertical-align: top;
+}
+.sidebar-header-blue {
+  background-color: #d5dff2;
+  width: 300px;
+}
+.sidebar-header-blue p {
+  margin: 0;
+  text-align: center;
+  font-weight: bold;
+}
+.sidebar-header-red p {
+  color: rgb(157, 8, 8);
+}
+.sidebar-sub-title {
+  background-color: #d5dff2;
+  width: 220px;
+}
+.sidebar-sub-title p {
+  text-align: center;
+  font-weight: bold;
+  font-size: 10px;
+  color: #003399;
+}
+.sidebar-background {
+  background-color: #faeef6;
+}
+.sidebar-background a {
+  font-size: 11px;
+  text-decoration: none;
+  color: #000000;
+}
+.sidebar-text-bold a {
+  font-weight: 600;
+}
+.sidebar-rss a {
+  font-size: 11px;
+  text-decoration: underline;
+  color: #003399;
+}
+.sidebar-note {
+  padding: 4px;
+}
+.sidebar-note p {
+  font-size: 10px;
+  color: #000000;
+}
+
+
+/* BongThom ID quick search */
+.quick-link {
+  display: flex;
+  align-items: center;
+  background-color:  #faeef6;
+  justify-content: center;
+}
+.quick-input {
+  width: 50px;
+  height: 20px;
+  margin-right: 5px;
+}
+.quick-btn {
+  width: 13px;
+  height: 18px;
+  background-color:  #faeef6;
+  border: 1px solid #000000;
+  font-weight: bold;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  color: green;
+}
+
+/* Middle content jobs*/
+.col-jobs {
+  width: 40%;
+  border-right: 3px dotted;
+  vertical-align: top;
+ 
+}
+
+/* right side classifieds */
+.col-classifieds {
+  width: 40%;
+  vertical-align: top;
+}
+.col-header {
+  background-color: #d5dff2;
+  text-align: center;
+}
+.col-header-title {
+  font-weight: bold;
+  font-size: 16px;
+  color: rgb(157, 8, 8);
+}
+.col-header-text {
+  font-size: 11px;
+}
+
+/* Search Bar */
+.search-bar {
+  display: flex;
+  align-items: center;
+  background-color:  #faeef6;
+  justify-content: center;
+  margin-bottom: 5px;
+}
+.search-bar-text {
+  font-size: 11px;
+}
+.search-bar-input {
+  width: 120px;
+  height: 20px;
+  margin: 0 5px;
+}
+.search-bar-btn {
+  width: 13px;
+  height: 18px;
+  background-color:  #faeef6;
+  border: 1px solid #000000;
+  font-weight: bold;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  color: green;
+}
+
+/*Job*/
+.job-row td {
+  padding-left: 20px;
+}
+.job-row-dot {
+  color: #000000;
+  font-size: 11px;
+  padding-right: 5px;
+}
+.job-row-title-thin{
+  font-size: 12px;
+  color: #0351ef;
+  text-decoration: underline;
+  font-weight: bold;
+}
+.job-row-title {
+  font-size: 12px;
+  color: #0351ef;
+  text-decoration: underline;
+  font-weight: 900;
+}
+.job-row-company-thin{
+  font-size: 12px;
+  font-style: oblique;
+  padding-right: 5px;
+}
+.job-row-company {
+  font-size: 12px;
+  font-style: oblique;
+  font-weight: 900;
+}
+
+/* Classified  */
+.classified-row td {
+  padding-left: 20px;
+}
+.classified-row-title {
+  font-size: 12px;
+  color: #0351ef;
+  font-weight: bold;
+  text-decoration: underline;
+  padding-left: 5px;
+}
+.classified-row-category {
+  font-size: 12px;
+  padding-left: 10px;
+  font-style: italic;
+  color: #000000;
+}
+
+/*Footer link inside classifieds and job*/
+.classified-footer {
+  text-align: center;
+  padding-bottom: 20px;
+}
+.classified-footer a {
+  font-size: 12px;
+  text-decoration: none;
+  color: black;
+}
